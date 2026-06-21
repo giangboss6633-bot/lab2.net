@@ -1,0 +1,14 @@
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\bin\Debug\net10.0\lab2_bai10.exe
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\bin\Debug\net10.0\lab2_bai10.deps.json
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\bin\Debug\net10.0\lab2_bai10.runtimeconfig.json
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\bin\Debug\net10.0\lab2_bai10.dll
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\bin\Debug\net10.0\lab2_bai10.pdb
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.GeneratedMSBuildEditorConfig.editorconfig
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.AssemblyInfoInputs.cache
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.AssemblyInfo.cs
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.csproj.CoreCompileInputs.cache
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.dll
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\refint\lab2_bai10.dll
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.pdb
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\lab2_bai10.genruntimeconfig.cache
+C:\IT3212 _IT3227_nguyenhangiang_20233801\lab2_exercise_code\lab2_bai10\obj\Debug\net10.0\ref\lab2_bai10.dll
